@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ระบบงานเภสัช</title>
+<meta name="description" content="รวมลิงก์ระบบงานเภสัชที่ใช้งานจริง: วันลา ฉลากยา Prepack, Stock Card, ยาเสพติด, กล่องยาฉุกเฉิน, ฉลากอินซูลิน">
+<meta property="og:title" content="ระบบงานเภสัช">
+<meta property="og:image" content="img/hero.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Kanit:wght@500;600;700&family=IBM+Plex+Sans+Thai:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday pharmacy work page, calm, clean, clinical
+   IDEA a hospital pharmacy shelf: each system printed like a drug label
+   PICTURE the apothecary-counter illustration as the hero, then six illustrated label cards
+   COLOUR white ground, olive green ink and bands, sage tint behind cards
+   TYPE Kanit for titles, IBM Plex Sans Thai for text
+   LAYOUT laptop: title on the hero's white left side, cards 3x2; phone: title, picture, one column */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121410);--ink:light-dark(#1f2416,#eef0e6);--mute:light-dark(#66705a,#a3ab94);--line:light-dark(#e3e8d6,#2f3526);--card:light-dark(#ffffff,#1b1e15);--ol:light-dark(#5b6b2e,#8fa34a);--ol2:#46531f;--soft:light-dark(#f5f7ec,#171a12)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 "IBM Plex Sans Thai",system-ui,sans-serif;overflow-x:clip}
+img{max-width:100%;display:block}
+h1,h2,h3,.lh{font-family:Kanit,"IBM Plex Sans Thai",sans-serif}
+.wrap{max-width:1240px;margin:0 auto;padding-inline:max(5vw,16px)}
+.hero{position:relative;background:#fff;color:#1f2416;border-bottom:6px solid #5b6b2e;overflow:hidden}
+.hero .bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:right center}
+.hero .wrap{position:relative;min-height:clamp(320px,34vw,460px);display:flex;flex-direction:column;justify-content:center;padding-block:40px}
+.ht{max-width:min(46%,520px)}
+.rxm{display:inline-grid;place-items:center;width:52px;height:52px;border-radius:12px;background:#5b6b2e;color:#fff;font:700 30px Georgia,serif;margin-bottom:16px}
+h1{font-size:clamp(34px,4.6vw,52px);line-height:1.05;letter-spacing:-.01em;margin:0;font-weight:700;color:#3f4a1c;text-wrap:balance}
+.ht p{margin:12px 0 0;font-size:17px;color:#55604a}
+.ht .n{display:inline-block;margin-top:18px;background:#eef3d6;color:#3f4a1c;border-radius:20px;padding:4px 14px;font-size:15px;font-weight:600}
+main{background:var(--soft);padding-block:clamp(28px,4vw,56px)}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.lab{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:0 2px 0 var(--line);transition:transform .2s,box-shadow .2s}
+.lab:hover{transform:translateY(-3px);box-shadow:0 8px 0 -2px var(--line)}
+.cov{display:block;aspect-ratio:16/9;background:#e4ebcf;overflow:hidden}
+.cov img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.lab:hover .cov img{transform:scale(1.03)}
+.lb{padding:14px 16px 16px;display:flex;flex-direction:column;gap:6px;flex:1;border-top:4px solid var(--ol)}
+.lh{display:flex;justify-content:space-between;align-items:center;font-size:13px;color:var(--mute);font-weight:500}
+.lh i{font-style:normal;font-family:Georgia,serif;font-weight:700;color:var(--ol);font-size:20px;line-height:1}
+h3{margin:0;font-size:20px;line-height:1.25;font-weight:600}
+h3 a{color:inherit;text-decoration:none}
+h3 a:hover{color:var(--ol)}
+.lb p{margin:0;color:var(--mute);font-size:15px;flex:1}
+.perf{border-top:2px dashed var(--line);margin:8px -16px 0;padding:12px 16px 0}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:8px 18px;border-radius:9px;background:var(--ol2);color:#fff;font:600 15px Kanit,sans-serif;text-decoration:none}
+.btn:hover{background:#5b6b2e}
+.btn:focus-visible,h3 a:focus-visible,.cov:focus-visible{outline:3px solid #b9cc7a;outline-offset:2px}
+.btn svg{width:16px;height:16px}
+footer{background:var(--bg);color:var(--mute);font-size:14px;border-top:1px solid var(--line);padding-block:22px}
+@media(max-width:1000px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:700px){
+ .hero .bg{position:static;height:auto;aspect-ratio:16/9;object-position:82% center;order:2}
+ .hero{display:flex;flex-direction:column}
+ .hero .wrap{min-height:0;padding-block:28px 18px}
+ .ht{max-width:none}
+}
+@media(max-width:600px){.grid{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){.lab,.cov img{transition:none}}
+</style>
+</head>
+<body>
+<header class="hero">
+ <img class="bg" src="img/hero.webp" alt="" width="1916" height="821">
+ <div class="wrap">
+  <div class="ht">
+   <span class="rxm" aria-hidden="true">℞</span>
+   <h1>ระบบงานเภสัช</h1>
+   <p>รวมเครื่องมือที่ฝ่ายเภสัชกรรมใช้งานจริงไว้ในหน้าเดียว กดเปิดได้ทันที</p>
+   <span class="n">6 ระบบ</span>
+  </div>
+ </div>
+</header>
+
+<main>
+ <div class="wrap">
+  <div class="grid" id="grid"></div>
+ </div>
+</main>
+
+<footer><div class="wrap">ระบบงานเภสัช · อัปเดตล่าสุด 2 ธ.ค. 2569</div></footer>
+
+<script>
+{
+const RX=[
+ {id:'leave',t:'ระบบวันลา ฝ่ายเภสัชกรรม',u:'https://script.google.com/macros/s/AKfycbyQEWjGpPh_KvfZg0RdU1YZm2848HU6Sez5YT1Lu78a2sHLb9klAegIuN4Ji6-1d7qh/exec',p:'Google Apps Script',x:'ยื่นลา ติดตามวันลาและการมาสาย ตามปีงบประมาณ'},
+ {id:'prepack',t:'ปริ้นฉลากยา Prepack',u:'https://script.google.com/macros/s/AKfycbyKP-Bf9VPUI9QXpy7qy0rA7qd7HTiwgqDF-qY1f4rKwZn8jdiLq_NQhlZZkiFb8x9r/exec',p:'Google Apps Script',x:'พิมพ์ฉลากยาแบ่งบรรจุล่วงหน้า พร้อมติดซอง'},
+ {id:'stock',t:'Stock Card คลังยา',u:'https://script.google.com/macros/s/AKfycbyCHfr3fN4ij7BwOkuz9K5nO2SBJOds02YkP-gPWs1EBgeFQXX3X5tXWMng_3VhYwmh5A/exec',p:'Google Apps Script',x:'บัญชีคุมรับ-จ่ายยาและยอดคงเหลือ'},
+ {id:'narc',t:'ระบบยาเสพติด',u:'https://script.google.com/macros/s/AKfycbwFfm4C_rTirFIQWNJ9Oo8VeX9PD_DCtm0p5iuZcBM1Y6WPwHnAAUDAbeR-FtWnZtjxNQ/exec',p:'Google Apps Script',x:'ทะเบียนควบคุมการรับ-จ่ายยาเสพติด'},
+ {id:'ebox',t:'กล่องยาฉุกเฉิน',u:'https://script.google.com/macros/s/AKfycbxPu_ulJ_XSv4ufjFhXjZ1zcDI0Y122JODWXuJjK2DOkpXM2AZDOHXJ2y_CsTAVjCItiw/exec',p:'Google Apps Script',x:'ติดตามกล่องยาฉุกเฉิน รายการยาและวันหมดอายุ'},
+ {id:'insulin',t:'ปริ้นฉลากช่วยยาฉีดอินซูลิน',u:'https://ppetchsak-ai.github.io/inj-insulin/',p:'GitHub Pages',x:'พิมพ์ฉลากช่วยผู้ป่วยใช้ปากกาอินซูลินให้ถูกขนาด'}
+];
+const go='<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h7v7M13 3 4 12"/></svg>';
+document.getElementById('grid').innerHTML=RX.map(r=>`<article class="lab">
+ <a class="cov" href="${r.u}" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="img/${r.id}.webp" alt="" width="960" height="540" loading="lazy"></a>
+ <div class="lb">
+  <div class="lh"><i aria-hidden="true">℞</i><span>${r.p}</span></div>
+  <h3><a href="${r.u}" target="_blank" rel="noopener">${r.t}</a></h3>
+  <p>${r.x}</p>
+  <div class="perf"><a class="btn" href="${r.u}" target="_blank" rel="noopener">เปิดระบบ ${go}</a></div>
+ </div>
+</article>`).join('');
+}
+</script>
+</body>
+</html>
